@@ -24,7 +24,7 @@ using namespace std;
 const string MODEL_PATH = "/home/m/opencv_test/crane.onnx";
 const int INPUT_WIDTH = 640;
 const int INPUT_HEIGHT = 640;
-const float CONF_THRESHOLD = 0.5f;
+const float CONF_THRESHOLD = 0.6f;
 const float NMS_THRESHOLD = 0.45f;
 const int NUM_CLASSES = 8;
 
