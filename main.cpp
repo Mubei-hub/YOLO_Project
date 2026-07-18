@@ -245,7 +245,7 @@ int runCamera()
         std::cerr << "串口打开失败" << std::endl;
         return 1;
     }*/
-    cap.open(2);//数字
+    cap.open(0);//数字
     m_cap.open(4);//豆子
 
     if (!cap.isOpened()&&!m_cap.isOpened())
